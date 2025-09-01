@@ -1,6 +1,6 @@
 module github.com/sluongng/nogo-analyzer/goci-lint/gofmt
 
-go 1.18
+go 1.25
 
 require (
 	github.com/golangci/gofmt v0.0.0-20240710011838-52c11c6007e5

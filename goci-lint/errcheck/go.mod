@@ -1,6 +1,6 @@
 module github.com/sluongng/nogo-analyzer/goci-lint/errcheck
 
-go 1.18
+go 1.25
 
 require (
 	github.com/kisielk/errcheck v1.7.0

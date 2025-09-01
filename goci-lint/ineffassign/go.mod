@@ -1,6 +1,6 @@
 module github.com/sluongng/nogo-analyzer/goci-lint/ineffassign
 
-go 1.18
+go 1.25
 
 require github.com/gordonklaus/ineffassign v0.1.0
 

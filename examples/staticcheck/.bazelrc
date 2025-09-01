@@ -1,3 +1,5 @@
+common --noenable_bzlmod
+
 # Copied part from the repo root.
 #
 test --test_output=errors

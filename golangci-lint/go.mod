@@ -1,6 +1,6 @@
 module github.com/sluongng/nogo-analyzer/golangci-lint
 
-go 1.22.5
+go 1.25.0
 
 require (
 	github.com/bazelbuild/rules_go v0.49.0
